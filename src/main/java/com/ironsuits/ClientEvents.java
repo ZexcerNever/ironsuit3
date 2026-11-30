@@ -270,9 +270,6 @@ public class ClientEvents {
             ps.mulPose(Axis.YP.rotationDegrees(yaw));
             ps.translate(0, -0.8, 0);
             pushed = true;
-            // ноги не «бегут» в воздухе
-            pl.animationSpeed = 0f;
-            pl.animationSpeedOld = 0f;
         }
 
         @SubscribeEvent
